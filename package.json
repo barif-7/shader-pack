@@ -1,0 +1,24 @@
+{
+  "name": "@barif-7/shader-pack",
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/barif-7/shader-pack.git"
+  },
+  "description": "Build a portable WGSL shader pack with optional SPIR-V and Metal output",
+  "bin": {
+    "shader-pack": "./cli.mjs"
+  },
+  "files": [
+    "cli.mjs",
+    "examples"
+  ],
+  "scripts": {
+    "test": "node --test"
+  }
+}
